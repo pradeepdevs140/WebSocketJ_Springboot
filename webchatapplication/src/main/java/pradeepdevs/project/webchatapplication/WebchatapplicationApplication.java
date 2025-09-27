@@ -1,0 +1,13 @@
+package pradeepdevs.project.webchatapplication;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class WebchatapplicationApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(WebchatapplicationApplication.class, args);
+	}
+
+}

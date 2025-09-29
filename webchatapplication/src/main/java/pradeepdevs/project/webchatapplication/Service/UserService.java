@@ -13,5 +13,8 @@ public class UserService {
 	public boolean userExits(String username) {
 		return userRepository.existByUsername(username);
 	}
+	public void setUserOnlineStatus(String username , boolean isOnline) {
+		userRepository.updateUserOnlineStatus(username, isOnline);
+	}
 
 }

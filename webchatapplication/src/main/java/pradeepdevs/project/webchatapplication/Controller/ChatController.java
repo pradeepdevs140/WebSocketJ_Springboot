@@ -67,7 +67,10 @@ public class ChatController {
 			}
 			if(chatMessage.getContent()==null) {
 				chatMessage.setContent("");
+				
 			}
+
+			chatMessage.setType(ChatMessage.MessageType.PRIVATE_MESSAGE);
 			ChatMessage saveMessage =  chatMessageRespository.save(chatMessage);
 			System.out.println("Message saves Successfully" + saveMessage.getId() );
 			try {

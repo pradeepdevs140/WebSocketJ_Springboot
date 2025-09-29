@@ -11,6 +11,8 @@ import jakarta.persistence.Table;
 @Entity
 @Table(name ="chatMessages")
 public class ChatMessage {
+	
+
 	public ChatMessage(Long id, String content, String sender, String recepient, String color, LocalDateTime timeStrap,
 			MessageType type) {
 		super();
@@ -97,6 +99,6 @@ public class ChatMessage {
 	private MessageType type;
 	
 	public enum MessageType{
-		CHAT , PRIVATE_MESSAGE , JOIN , LEAE, TYPING
+		CHAT , PRIVATE_MESSAGE , JOIN , LEAVE, TYPING
 	}
 }
